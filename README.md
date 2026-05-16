@@ -59,24 +59,7 @@ Realtime Dashboard
 
 ---
 
-# Project Structure
 
-```text
-user-activity-monitoring/
-│
-├── data/
-├── producer/
-├── consumer/
-├── dashboard/
-├── database/
-├── docker/
-├── configs/
-├── docs/
-├── requirements.txt
-└── README.md
-```
-
----
 
 # Dataset
 
@@ -107,9 +90,10 @@ cd user-activity-monitoring
 
 ---
 
-## 2. Active Virtual Environment
+## 2. Create and Active Virtual Environment
 
 ### Windows
+python -m venv venv
 
 venv\Scripts\activate
 
